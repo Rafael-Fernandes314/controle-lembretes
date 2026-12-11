@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef5ff;
+    color: #153488;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #64748b;
+}
+
+.formulario, .lista {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c1d5ff;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+button {
+    background: #005fad;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #153488;
+}
+
+.formulario button {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.cancelar {
+    display: inline-block;
+    margin-top: 15px;
+    color: #64748b;
+    text-decoration: none;
+}
+
+.lembrete {
+    background: #f4f8ff;
+    border: 1px solid #d5e4fa;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.lembrete h3 {
+    margin-bottom: 12px;
+}
+
+.lembrete p {
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.acoes a {
+    background: #dcecff;
+    color: #005fad;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.acoes form {
+    display: inline;
+}
+
+.excluir {
+    background: #dc3545;
+}
+
+.excluir:hover {
+    background: #b02a37;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .formulario, .lista {
+        padding: 18px;
+    }
+
+    .acoes {
+        gap: 8px;
+    }
+}
